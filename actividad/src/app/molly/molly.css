@@ -1,0 +1,15 @@
+p {
+    background-color: cyan;
+    border: 2px solid red;      /* Contorno del párrafo */
+    color: black;               /* Color de  palabras */
+    padding: 8px;                /* Espacio  */
+}
+
+.centrar-img {
+  display: block;
+  margin: 0 auto;
+}
+
+.centrar-contenido {
+  text-align: right;   
+}

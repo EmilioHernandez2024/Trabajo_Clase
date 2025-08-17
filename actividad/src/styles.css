@@ -1,0 +1,7 @@
+/* You can add global styles to this file, and also import other style files */
+p {
+    background-color: red;
+    border: 2px solid blue;
+    color: yellow;
+    padding: 8px;
+}

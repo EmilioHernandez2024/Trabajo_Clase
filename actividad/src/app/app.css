@@ -1,0 +1,6 @@
+.centrar-contenido {
+  text-align: center;
+  max-width: 900px;      /* Limita el ancho */
+  margin: 0 auto;        /* Centra el contenido */
+  padding: 16px; 
+}
